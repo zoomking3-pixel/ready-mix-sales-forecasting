@@ -1,0 +1,29 @@
+# Private business data — never commit
+data/
+
+# CSV files anywhere in the project
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / secrets
+.env
+.env.*
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local Prophet install (installed to short path to work around Windows long-path limit)
+plib/
+
+# Claude Code session memory (local tooling — not part of the project)
+.claude/
